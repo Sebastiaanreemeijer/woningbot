@@ -33,6 +33,9 @@
    "https://huisvanverhuur.nl/aanbod/1145/thomas_a_kempisstraat_100a_zwolle"
   ],
   "https://www.huurwoningen.nl/in/zwolle/?sort=published_at&direction=desc": [
+   "https://www.huurwoningen.nl/huren/zwolle/1773f491/wanningstraat",
+   "https://www.huurwoningen.nl/huren/zwolle/08ab7622/boormolen",
+   "https://www.huurwoningen.nl/huren/zwolle/0acd5b35/beeldsnijderstraat",
    "https://www.huurwoningen.nl/huren/zwolle/fc9b85cc/van-karnebeekstraat",
    "https://www.huurwoningen.nl/huren/zwolle/7cdc90b1/assendorperstraat",
    "https://www.huurwoningen.nl/huren/zwolle/2166a5eb/groeneweg",
@@ -371,6 +374,7 @@
    "https://www.pepermakelaars.nl/aanbod/woningaanbod/zwolle/huur/huis-9835342-Kapelsteeg-25B"
   ],
   "https://kamernet.nl/huren/huurwoningen-zwolle?radius=5&minSize=0&maxRent=0": [
+   "https://kamernet.nl/huren/kamer-zwolle/bloemendalstraat/kamer-2422647",
    "https://kamernet.nl/huren/kamer-staphorst/muldersweg/kamer-2422557",
    "https://kamernet.nl/huren/kamer-zwolle/knoppertkamp/kamer-2422071",
    "https://kamernet.nl/huren/kamer-kampen/vloeddijk/kamer-2421926",
@@ -421,6 +425,8 @@
    "https://www.dewoningwinkel.nl/woning/zwolle-menno-van-coehoornsingel-H01002615693"
   ],
   "https://directwonen.nl/huurwoningen-huren/zwolle": [
+   "https://directwonen.nl/huurwoningen-huren/zwolle/van-karnebeekstraat/kamer-524743",
+   "https://directwonen.nl/huurwoningen-huren/zwolle/hoogstraat/appartement-524733",
    "https://directwonen.nl/huurwoningen-huren/zwolle/burgemeester-drijbersingel/appartement-524693",
    "https://directwonen.nl/huurwoningen-huren/zwolle/veldbeemdgras/appartement-524664",
    "https://directwonen.nl/huurwoningen-huren/zwolle/prof.-feldmannweg/woning-524610",
@@ -515,25 +521,25 @@
  "fouten": {
   "https://www.huurwoningen.nl/in/zwolle/?sort=published_at&direction=desc": 0,
   "https://huisvanverhuur.nl/aanbod": 0,
-  "https://www.funda.nl/zoeken/huur?selected_area=[%22zwolle%22]&sort=%22date_down%22": 1277,
+  "https://www.funda.nl/zoeken/huur?selected_area=[%22zwolle%22]&sort=%22date_down%22": 1278,
   "https://www.vesteda.com/nl/woning-zoeken?placeType=1&sortType=0&radius=20&s=Zwolle&sc=woning&latitude=52.51677322387695&longitude=6.083022117614746&filters=&priceFrom=500&priceTo=9999": 0,
-  "https://www.123wonen.nl/huurwoningen/in/zwolle/sort/newest": 3604,
+  "https://www.123wonen.nl/huurwoningen/in/zwolle/sort/newest": 3605,
   "https://maxxhuren.nl/woonruimte-huren/?city=Zwolle&type=&max=": 0,
   "https://hartstadmakelaars.nl/aanbod/?filter-type=huren&price-min=0&price-max=unlimited&bedrooms-min=0&bedrooms-max=unlimited&surface-min=0&surface-max=unlimited": 0,
   "https://www.huisraadmakelaardij.nl/aanbod": 0,
   "https://vvz.nu/aanbod/": 0,
   "https://www.pepermakelaars.nl/aanbod/woningaanbod/ZWOLLE/huur/": 0,
   "https://kamernet.nl/huren/huurwoningen-zwolle?radius=5&minSize=0&maxRent=0": 0,
-  "https://vbtverhuurmakelaars.nl/woningen": 3604,
+  "https://vbtverhuurmakelaars.nl/woningen": 3605,
   "https://huurenbeheer.nl/overzicht-huuraanbod/": 0,
   "https://nederwoon.nl/search?search_type=1&city=Zwolle+%281%29": 0,
   "https://www.domica.nl/woningaanbod?offer=rent&location=Zwolle": 0,
-  "https://degraafvanvilsteren.nl/woningaanbod?buy_rent=rent": 3604,
+  "https://degraafvanvilsteren.nl/woningaanbod?buy_rent=rent": 3605,
   "https://www.dewoningwinkel.nl/woningaanbod?bog=off&offer=rent&location=Zwolle&surface=42": 0,
   "https://directwonen.nl/huurwoningen-huren/zwolle": 0,
-  "https://www.vestim.nl/woningen?kantoor=zwolle&status=&min-price=&max-price=": 3604,
+  "https://www.vestim.nl/woningen?kantoor=zwolle&status=&min-price=&max-price=": 3605,
   "https://homebay.nl/aanbod/": 0,
   "https://nmgwonen.nl/huur/#q1ZKTClKLY4vyElMLAFS-cUlyfkpqUpWSlXl-Tk5qUo6SgWJ6anFQIGM0tIipVoA": 0,
-  "https://www.woninghuren.nl/aanbod/te-huur#?gesorteerd-op=prijs%2B&locatie=Zwolle": 96
+  "https://www.woninghuren.nl/aanbod/te-huur#?gesorteerd-op=prijs%2B&locatie=Zwolle": 97
  }
 }
