@@ -201,6 +201,9 @@
    "https://www.vesteda.com/nl/huurwoningen-zwolle/les-pavillions/noordzeelaan-36h-zwolle-38982"
   ],
   "https://maxxhuren.nl/woonruimte-huren/?city=Zwolle&type=&max=": [
+   "https://maxxhuren.nl/objects/ads/view/id-24667",
+   "https://maxxhuren.nl/objects/ads/view/id-24666",
+   "https://maxxhuren.nl/objects/ads/view/id-24665",
    "https://maxxhuren.nl/objects/ads/view/id-24656",
    "https://maxxhuren.nl/objects/ads/view/id-24652",
    "https://maxxhuren.nl/objects/ads/view/id-24651",
@@ -506,6 +509,10 @@
    "https://www.dewoningwinkel.nl/woning/zwolle-menno-van-coehoornsingel-H01002615693"
   ],
   "https://directwonen.nl/huurwoningen-huren/zwolle": [
+   "https://directwonen.nl/huurwoningen-huren/zwolle/enkstraat/kamer-525425",
+   "https://directwonen.nl/huurwoningen-huren/zwolle/enkstraat/kamer-525426",
+   "https://directwonen.nl/huurwoningen-huren/zwolle/deventerstraatweg/studio-525427",
+   "https://directwonen.nl/huurwoningen-huren/zwolle/deventerstraatweg/studio-525417",
    "https://directwonen.nl/huurwoningen-huren/zwolle/telemannstraat/studio-525340",
    "https://directwonen.nl/huurwoningen-huren/zwolle/zerboltstraat/appartement-525160",
    "https://directwonen.nl/huurwoningen-huren/zwolle/blekerswegje/appartement-525097",
@@ -568,6 +575,7 @@
    "https://directwonen.nl/huurwoningen-huren/zwolle/assendorperstraat/studio-521659"
   ],
   "https://homebay.nl/aanbod/": [
+   "https://homebay.nl/aanbod/dokkumerdiep-19-zaandam",
    "https://homebay.nl/aanbod/kluiverkamp-20-koog-aan-de-zaan",
    "https://homebay.nl/aanbod/eleanor-rooseveltlaan-18-amstelveen",
    "https://homebay.nl/aanbod/pastoorstraat-1b-arnhem",
@@ -619,6 +627,7 @@
    "https://www.domica.nl/woning/zwolle-donizettistraat-H106850059"
   ],
   "https://www.woninghuren.nl/aanbod/te-huur#?gesorteerd-op=prijs%2B&locatie=Zwolle": [
+   "https://www.woninghuren.nl/aanbod/te-huur/details/25050-jacobvanneckstraat-148-zwolle",
    "https://www.woninghuren.nl/aanbod/te-huur/details/25004-menistenstraat-17-zwolle",
    "https://www.woninghuren.nl/aanbod/te-huur/details/24952-jacobvanneckstraat-124-zwolle",
    "https://www.woninghuren.nl/aanbod/te-huur/details/24766-assiesstraat-36-zwolle",
@@ -642,22 +651,22 @@
   ]
  },
  "fouten": {
-  "https://www.huurwoningen.nl/in/zwolle/?sort=published_at&direction=desc": 0,
+  "https://www.huurwoningen.nl/in/zwolle/?sort=published_at&direction=desc": 1,
   "https://huisvanverhuur.nl/aanbod": 0,
-  "https://www.funda.nl/zoeken/huur?selected_area=[%22zwolle%22]&sort=%22date_down%22": 370,
+  "https://www.funda.nl/zoeken/huur?selected_area=[%22zwolle%22]&sort=%22date_down%22": 371,
   "https://www.vesteda.com/nl/woning-zoeken?placeType=1&sortType=0&radius=20&s=Zwolle&sc=woning&latitude=52.51677322387695&longitude=6.083022117614746&filters=&priceFrom=500&priceTo=9999": 0,
-  "https://www.123wonen.nl/huurwoningen/in/zwolle/sort/newest": 4988,
+  "https://www.123wonen.nl/huurwoningen/in/zwolle/sort/newest": 4989,
   "https://maxxhuren.nl/woonruimte-huren/?city=Zwolle&type=&max=": 0,
   "https://hartstadmakelaars.nl/aanbod/?filter-type=huren&price-min=0&price-max=unlimited&bedrooms-min=0&bedrooms-max=unlimited&surface-min=0&surface-max=unlimited": 0,
   "https://www.huisraadmakelaardij.nl/aanbod": 0,
   "https://vvz.nu/aanbod/": 0,
   "https://www.pepermakelaars.nl/aanbod/woningaanbod/ZWOLLE/huur/": 0,
   "https://kamernet.nl/huren/huurwoningen-zwolle?radius=5&minSize=0&maxRent=0": 0,
-  "https://vbtverhuurmakelaars.nl/woningen": 329,
+  "https://vbtverhuurmakelaars.nl/woningen": 330,
   "https://huurenbeheer.nl/overzicht-huuraanbod/": 0,
   "https://nederwoon.nl/search?search_type=1&city=Zwolle+%281%29": 0,
   "https://www.domica.nl/woningaanbod?offer=rent&location=Zwolle": 0,
-  "https://degraafvanvilsteren.nl/woningaanbod?buy_rent=rent": 4988,
+  "https://degraafvanvilsteren.nl/woningaanbod?buy_rent=rent": 4989,
   "https://www.dewoningwinkel.nl/woningaanbod?bog=off&offer=rent&location=Zwolle&surface=42": 0,
   "https://directwonen.nl/huurwoningen-huren/zwolle": 0,
   "https://www.vestim.nl/woningen?kantoor=zwolle&status=&min-price=&max-price=": 0,
